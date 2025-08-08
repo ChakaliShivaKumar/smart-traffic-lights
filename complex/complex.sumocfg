@@ -8,9 +8,15 @@
         <tripinfo-output value="complex_tripinfo.xml"/>
     </output>
 
-        <time>
-      <begin value="0"/>
+    <time>
+        <begin value='0'/>
+        <end value='500'/>
     </time>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+    </report>
 
     <processing>
         <time-to-teleport value="-1"/>
